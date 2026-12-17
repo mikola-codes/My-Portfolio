@@ -27,7 +27,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
       (data.highlights || []).forEach((h) => {
         const li = document.createElement('li');
-        li.innerHTML = `<strong>${h.label}:</strong> ${h.details}`;
+        const label = document.createElement('strong');
+        label.textContent = `${h.label}:`;
+        li.append(label, ` ${h.details}`);
         mHighlights.appendChild(li);
       });
 

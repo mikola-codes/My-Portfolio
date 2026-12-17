@@ -3,6 +3,8 @@ declare(strict_types=1);
 
 require_once __DIR__ . '/config/db.php';
 require_once __DIR__ . '/includes/helpers.php';
+require_once __DIR__ . '/includes/content.php';
+require_once __DIR__ . '/includes/auth.php';
 
 $pdo = get_db();
 
@@ -12,18 +14,19 @@ $contactError = '';
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($_POST['action'] ?? '') === 'send_message') {
     if (!verify_csrf($_POST['csrf_token'] ?? '')) {
         $contactError = 'Invalid session token. Please refresh and try again.';
+    } elseif (rate_limited($pdo, 'message', MAX_MESSAGES)) {
+        $contactError = 'Too many messages. Please try again in ' . RATE_WINDOW_MINUTES . ' minutes.';
     } else {
-        $name = trim($_POST['sender_name'] ?? '');
-        $email = trim($_POST['sender_email'] ?? '');
-        $subject = trim($_POST['subject'] ?? '');
-        $message = trim($_POST['message'] ?? '');
-
-        if ($name === '' || !filter_var($email, FILTER_VALIDATE_EMAIL) || $message === '') {
-            $contactError = 'Please provide your name, a valid email, and a message.';
-        } else {
-            $stmt = $pdo->prepare('INSERT INTO contact_messages (sender_name, sender_email, subject, message) VALUES (?, ?, ?, ?)');
-            $stmt->execute([$name, $email, $subject !== '' ? $subject : null, $message]);
+        $input = array_intersect_key($_POST, array_flip(['sender_name', 'sender_email', 'subject', 'message']));
+        try {
+            content_save($pdo, 'messages', null, $input, 'create');
+            rate_record($pdo, 'message');
             $contactSuccess = 'Message sent! Thanks for reaching out.';
+        } catch (ContentError $e) {
+            $labels = content_resources()['messages']['fields'];
+            foreach ($e->fields as $name => $problem) {
+                $contactError .= "{$labels[$name]['label']}: {$problem} ";
+            }
         }
     }
 }

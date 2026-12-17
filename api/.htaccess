@@ -1,0 +1,7 @@
+# Send /api/projects/1 to /api/index.php/projects/1
+RewriteEngine On
+RewriteRule ^index\.php(/|$) - [L]
+RewriteRule ^(.*)$ index.php/$1 [L]
+
+# Some hosts hide this header from PHP, which would break bearer tokens
+SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1

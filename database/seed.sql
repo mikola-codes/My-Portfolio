@@ -1,3 +1,5 @@
+SET NAMES utf8mb4;
+
 USE portfolio_cms;
 
 -- Profile
@@ -7,7 +9,7 @@ VALUES (
   'Miko R. Zamora',
   'I build web systems that replace manual work.',
   'BS Computer Science student at Western Mindanao State University focused on practical, secure PHP/MySQL web applications and clean UI/UX.',
-  'Detail-oriented Computer Science student with hands-on experience in web application development, relational database design, and IT support. Through my OJT at ECOZONE and full-stack projects like HireHub, GiftHub, and REKORD, I focus on turning messy manual workflows into reliable digital systems.',
+  'Detail-oriented Computer Science student with hands-on experience in web application development, relational database design, and IT support. Through my OJT at ECOZONE and full-stack academic and venture work, I focus on turning messy manual workflows into reliable digital systems.',
   'Zamboanga City, Philippines',
   'mikolairamos@gmail.com',
   'ae202402613@wmsu.edu.ph',
@@ -18,7 +20,7 @@ VALUES (
 
 -- Projects
 INSERT INTO projects (id, title, slug, status, role, summary, description, period_label, live_url, repo_url, is_featured, sort_order) VALUES
-(1, 'HireHub', 'hirehub', 'live', 'Full-Stack Developer',
+(1, 'HireHub', 'hirehub', 'completed', 'Full-Stack Developer',
  'Full-stack job posting and recruitment portal with role-based access, resume vault, and employer verification.',
  'Built and deployed across Windows (XAMPP) and Ubuntu Linux (VirtualBox/WSL) with a 21-table normalized MySQL schema, PDO prepared statements, CSRF protection, and .htaccess upload security.',
  '2026', NULL, 'https://github.com/mikola-codes/Hirehub', 1, 1),
@@ -26,7 +28,7 @@ INSERT INTO projects (id, title, slug, status, role, summary, description, perio
  'Mobile-first sari-sari store record keeper replacing paper notebooks for daily sales, inventory, and utang.',
  'Developed during the Wadhwani Foundation Venture Journey and validated with 5 Zamboanga City store owners. Features one-tap sales logging, low-stock alerts, utang tracking, and automatic daily summaries.',
  '2026', 'https://rekordd.netlify.app/', 'https://github.com/mikola-codes/Rekord', 1, 2),
-(3, 'GiftHub', 'gifthub', 'live', 'Full-Stack Developer',
+(3, 'GiftHub', 'gifthub', 'completed', 'Full-Stack Developer',
  'Web-based gift wrapping service request system with normalized SQL database, admin KPI dashboard, and printable documents.',
  'Replaces manual order tracking with automated email notifications, status workflows, and an executive summary dashboard.',
  'Sept – Dec 2025', NULL, 'https://github.com/mikola-codes/Gift-Wrapping-Service-Request-System', 1, 3),
@@ -81,11 +83,9 @@ INSERT INTO experiences (title, organization, location, type, period_label, desc
 ('Mobile & UI/UX Lead (REKORD)', 'Wadhwani Foundation Venture Journey', 'WMSU, Zamboanga City', 'venture', '2026',
  'Designed and prototyped a mobile-first record-keeping web app for sari-sari stores; conducted user interviews and usability testing with 5 local store owners.', 2),
 ('Administrative Assistant', 'One Nephro Dialysis & Diagnostic Center', 'Zamboanga City', 'work', 'Jun – Aug 2025',
- 'Maintained accurate patient and office records, digitized daily documentation, and streamlined administrative workflows using computer tools.', 3),
+ 'Maintained accurate patient and office records using computer tools.', 3),
 ('Virtual Assistant', 'Silicon Valley Commerce', 'Zamboanga del Sur', 'work', 'Feb – Sep 2024',
- 'Managed data entry, online research, and digital file organization across remote team platforms to keep daily operations on schedule.', 4),
-('Supreme Student Government (SSG) Officer', 'Talisayan National High School', 'Zamboanga City', 'leadership', '2022 – 2024',
- 'Coordinated school-wide programs and represented the student body in planning and administrative meetings.', 5);
+ 'Managed data entry, online research, and digital file organization for remote operations.', 4);
 
 -- Education
 INSERT INTO education (degree_or_track, institution, location, period_label, notes, sort_order) VALUES
@@ -94,12 +94,10 @@ INSERT INTO education (degree_or_track, institution, location, period_label, not
 
 -- Certifications
 INSERT INTO certifications (title, issuer, year_label, sort_order) VALUES
-('Responsive Web Design', 'FreeCodeCamp', '2025', 1),
-('Effective Communication in the Workplace', 'Alison', '2026', 2),
-('Office Etiquette and Professionalism', 'Alison', '2026', 3),
-('Beginner''s Guide to Time Management', 'Alison', '2026', 4);
+('Responsive Web Design', 'FreeCodeCamp', '2025', 1);
 
 -- Default Admin User (username: admin | password: password)
+-- Change the password in the CMS under Account before putting this online.
 INSERT INTO admin_users (username, password_hash)
 VALUES ('admin', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi')
 ON DUPLICATE KEY UPDATE username = VALUES(username);

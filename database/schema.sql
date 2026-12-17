@@ -1,3 +1,5 @@
+SET NAMES utf8mb4;
+
 CREATE DATABASE IF NOT EXISTS portfolio_cms
   CHARACTER SET utf8mb4
   COLLATE utf8mb4_unicode_ci;
@@ -25,7 +27,7 @@ CREATE TABLE IF NOT EXISTS projects (
   id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
   title VARCHAR(100) NOT NULL,
   slug VARCHAR(100) NOT NULL UNIQUE,
-  status ENUM('live', 'prototype', 'in_progress') NOT NULL DEFAULT 'prototype',
+  status ENUM('live', 'prototype', 'in_progress', 'completed') NOT NULL DEFAULT 'prototype',
   role VARCHAR(100) NOT NULL,
   summary VARCHAR(255) NOT NULL,
   description TEXT NULL,
@@ -109,3 +111,26 @@ CREATE TABLE IF NOT EXISTS admin_users (
   password_hash VARCHAR(255) NOT NULL,
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+
+-- Bearer tokens issued by POST /api/auth/login (only a SHA-256 hash is stored)
+CREATE TABLE IF NOT EXISTS api_tokens (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  admin_id INT UNSIGNED NOT NULL,
+  token_hash CHAR(64) NOT NULL UNIQUE,
+  expires_at DATETIME NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  CONSTRAINT fk_tokens_admin FOREIGN KEY (admin_id) REFERENCES admin_users(id) ON DELETE CASCADE
+);
+
+-- Recent failed logins and contact messages per IP; old rows are removed automatically
+CREATE TABLE IF NOT EXISTS rate_limits (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  action VARCHAR(20) NOT NULL,
+  ip VARCHAR(45) NOT NULL,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  INDEX idx_rate_limits (action, ip, created_at)
+);
+
+-- Upgrade databases created before the 'completed' status existed
+ALTER TABLE projects
+  MODIFY status ENUM('live', 'prototype', 'in_progress', 'completed') NOT NULL DEFAULT 'prototype';

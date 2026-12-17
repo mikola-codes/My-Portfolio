@@ -1,0 +1,8 @@
+# Vercel only hosts the static page. It can't run PHP, and would serve these files as source code.
+/admin
+/api
+/config
+/database
+/includes
+/postman
+/portfolio.php

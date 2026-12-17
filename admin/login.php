@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 require_once __DIR__ . '/../config/db.php';
 require_once __DIR__ . '/../includes/helpers.php';
+require_once __DIR__ . '/../includes/auth.php';
 
 if (!empty($_SESSION['admin_id'])) {
     header('Location: index.php');
@@ -13,15 +14,13 @@ $error = '';
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if (!verify_csrf($_POST['csrf_token'] ?? '')) {
         $error = 'Invalid session token.';
+    } elseif (rate_limited(get_db(), 'login', MAX_FAILED_LOGINS)) {
+        $error = 'Too many failed logins. Try again in ' . RATE_WINDOW_MINUTES . ' minutes.';
     } else {
-        $username = trim($_POST['username'] ?? '');
-        $password = $_POST['password'] ?? '';
-        $stmt = get_db()->prepare('SELECT id, password_hash FROM admin_users WHERE username = ? LIMIT 1');
-        $stmt->execute([$username]);
-        $user = $stmt->fetch();
-
-        if ($user && password_verify($password, $user['password_hash'])) {
-            $_SESSION['admin_id'] = (int) $user['id'];
+        $adminId = check_login(get_db(), trim((string) ($_POST['username'] ?? '')), (string) ($_POST['password'] ?? ''));
+        if ($adminId !== null) {
+            session_regenerate_id(true);
+            $_SESSION['admin_id'] = $adminId;
             header('Location: index.php');
             exit;
         }
@@ -40,8 +39,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <body>
   <div class="container" style="max-width:420px; padding-top:96px;">
     <div class="card">
-      <h2 style="margin-bottom:8px;">CMS Admin Login</h2>
-      <p class="meta-line" style="margin-bottom:20px;">Default: <code>admin</code> / <code>password</code></p>
+      <h2 style="margin-bottom:20px;">CMS Admin Login</h2>
       <?php if ($error): ?>
         <div class="alert alert-error"><?= e($error) ?></div>
       <?php endif; ?>
@@ -57,7 +55,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         </div>
         <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Sign In</button>
       </form>
-      <p style="margin-top:16px; text-align:center;"><a href="../index.php">← Back to Portfolio</a></p>
+      <p style="margin-top:16px; text-align:center;"><a href="../portfolio.php">← Back to Portfolio</a></p>
     </div>
   </div>
 </body>
