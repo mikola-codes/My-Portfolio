@@ -1,15 +1,15 @@
 @import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap");
 
 :root {
-  --bg: #f8f7f4;
-  --surface: #ffffff;
-  --border: #e5e2dc;
-  --text: #18181b;
-  --muted: #52525b;
-  --accent: #c2410c;
-  --accent-hover: #9a3412;
-  --accent-soft: #fff7ed;
-  --accent-border: #fed7aa;
+  --bg: #09090b;
+  --surface: #111114;
+  --border: #27272a;
+  --text: #fafafa;
+  --muted: #a1a1aa;
+  --accent: #f97316;
+  --accent-hover: #ea580c;
+  --accent-soft: rgba(249, 115, 22, 0.12);
+  --accent-border: rgba(249, 115, 22, 0.35);
   --radius: 12px;
   --container: 1120px;
 }
