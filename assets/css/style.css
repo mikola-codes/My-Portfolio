@@ -1,15 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap');
 
 :root {
-  --bg: #F8F7F4;
-  --surface: #FFFFFF;
-  --border: #E5E2DC;
-  --text: #18181B;
-  --muted: #52525B;
-  --accent: #C2410C;
-  --accent-hover: #9A3412;
-  --accent-soft: #FFF7ED;
-  --accent-border: #FED7AA;
+  --bg: #0B0F19;
+  --surface: #111827;
+  --surface-hover: #161F33;
+  --border: #1F2937;
+  --text: #F9FAFB;
+  --muted: #9CA3AF;
+  --accent: #F97316;
+  --accent-hover: #EA580C;
+  --accent-soft: rgba(249, 115, 22, 0.12);
+  --accent-border: rgba(249, 115, 22, 0.32);
   --radius: 12px;
   --container: 1120px;
 }
@@ -25,6 +26,7 @@ html {
 body {
   margin: 0;
   background: var(--bg);
+  background-image: radial-gradient(circle at 20% 0%, rgba(249, 115, 22, 0.08), transparent 45%);
   color: var(--text);
   font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   font-size: 16px;
@@ -37,6 +39,7 @@ h1, h2, h3, h4 {
   letter-spacing: -0.02em;
   line-height: 1.2;
   margin: 0;
+  color: var(--text);
 }
 
 a {
@@ -59,8 +62,8 @@ a:hover {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(248, 247, 244, 0.92);
-  backdrop-filter: blur(8px);
+  background: rgba(11, 15, 25, 0.85);
+  backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
 }
 
@@ -95,6 +98,7 @@ a:hover {
   color: var(--muted);
   font-size: 0.95rem;
   font-weight: 500;
+  transition: color 0.15s ease;
 }
 
 .nav-links a:hover {
@@ -135,7 +139,7 @@ section {
 
 /* Hero */
 .hero {
-  padding: 72px 0 88px;
+  padding: 80px 0 88px;
 }
 
 .hero-grid {
@@ -146,7 +150,7 @@ section {
 }
 
 .hero h1 {
-  font-size: clamp(2.1rem, 4vw, 3.1rem);
+  font-size: clamp(2.2rem, 4.2vw, 3.25rem);
   margin-bottom: 20px;
 }
 
@@ -173,7 +177,7 @@ section {
   font-size: 0.95rem;
   cursor: pointer;
   border: 1px solid transparent;
-  transition: background 0.15s ease, border-color 0.15s ease;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
 }
 
 .btn-primary {
@@ -184,6 +188,7 @@ section {
 .btn-primary:hover {
   background: var(--accent-hover);
   text-decoration: none;
+  transform: translateY(-1px);
 }
 
 .btn-outline {
@@ -193,7 +198,8 @@ section {
 }
 
 .btn-outline:hover {
-  border-color: var(--text);
+  border-color: var(--muted);
+  background: var(--surface-hover);
   text-decoration: none;
 }
 
@@ -207,8 +213,8 @@ section {
   height: 260px;
   border-radius: 50%;
   object-fit: cover;
-  border: 4px solid var(--surface);
-  box-shadow: 0 12px 32px rgba(24, 24, 27, 0.08);
+  border: 3px solid var(--border);
+  box-shadow: 0 0 40px rgba(249, 115, 22, 0.15);
 }
 
 /* Cards & Grids */
@@ -226,6 +232,12 @@ section {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.projects-grid .card:hover {
+  border-color: rgba(249, 115, 22, 0.45);
+  transform: translateY(-2px);
 }
 
 .card-top {
@@ -273,7 +285,7 @@ section {
   border-radius: 6px;
   background: var(--bg);
   border: 1px solid var(--border);
-  color: var(--text);
+  color: #D1D5DB;
 }
 
 .card-links {
@@ -372,7 +384,7 @@ section {
 
 .timeline-org {
   font-weight: 600;
-  color: var(--muted);
+  color: #D1D5DB;
   margin: 2px 0 8px;
 }
 
@@ -392,6 +404,7 @@ section {
   font-size: 0.9rem;
   font-weight: 600;
   margin-bottom: 6px;
+  color: #E5E7EB;
 }
 
 .form-group input,
@@ -400,7 +413,7 @@ section {
   padding: 11px 14px;
   border: 1px solid var(--border);
   border-radius: 8px;
-  background: var(--surface);
+  background: var(--bg);
   font: inherit;
   color: var(--text);
 }
@@ -419,22 +432,22 @@ section {
 }
 
 .alert-success {
-  background: #ECFDF5;
-  color: #065F46;
-  border: 1px solid #A7F3D0;
+  background: rgba(16, 185, 129, 0.12);
+  color: #6EE7B7;
+  border: 1px solid rgba(16, 185, 129, 0.3);
 }
 
 .alert-error {
-  background: #FEF2F2;
-  color: #991B1B;
-  border: 1px solid #FECACA;
+  background: rgba(239, 68, 68, 0.12);
+  color: #FCA5A5;
+  border: 1px solid rgba(239, 68, 68, 0.3);
 }
 
 /* Modal */
 .modal-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(24, 24, 27, 0.55);
+  background: rgba(0, 0, 0, 0.75);
   display: none;
   align-items: center;
   justify-content: center;
@@ -448,6 +461,7 @@ section {
 
 .modal-box {
   background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: var(--radius);
   max-width: 640px;
   width: 100%;
@@ -467,6 +481,7 @@ section {
   width: 34px;
   height: 34px;
   font-size: 1.2rem;
+  color: var(--text);
   cursor: pointer;
 }
 
