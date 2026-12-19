@@ -1,334 +1,517 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Miko R. Zamora — Portfolio</title>
-  <meta name="description" content="Miko R. Zamora — BS Computer Science student building practical PHP/MySQL web systems and clean UI/UX in Zamboanga City.">
-  <meta property="og:title" content="Miko R. Zamora — Portfolio">
-  <meta property="og:description" content="BS Computer Science student building practical PHP/MySQL web systems that replace manual work.">
-  <meta property="og:image" content="assets/img/miko.jpg">
-  <link rel="stylesheet" href="assets/css/style.css">
-</head>
-<body id="top">
-
-<header class="site-header">
-  <div class="container nav-inner">
-    <a href="#top" class="brand">Miko R. Zamora</a>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
-</header>
-
-<main>
-  <!-- 1. HERO -->
-  <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <span class="section-label">BS Computer Science · Zamboanga City, Philippines</span>
-        <h1>I build web systems that replace manual work.</h1>
-        <p class="hero-bio">BS Computer Science student at Western Mindanao State University focused on practical, secure PHP/MySQL web applications and clean UI/UX.</p>
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
-          <a href="#contact" class="btn btn-outline">Get in Touch</a>
-        </div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Miko R. Zamora — Portfolio</title>
+    <meta
+      name="description"
+      content="Miko R. Zamora — BS Computer Science student building practical PHP/MySQL web systems and clean UI/UX in Zamboanga City."
+    />
+    <meta property="og:title" content="Miko R. Zamora — Portfolio" />
+    <meta
+      property="og:description"
+      content="BS Computer Science student building practical PHP/MySQL web systems that replace manual work."
+    />
+    <meta property="og:image" content="assets/img/miko.jpg" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body id="top">
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="#top" class="brand">Miko R. Zamora</a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation"
+        >
+          ☰
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
       </div>
-      <div class="hero-photo-wrap">
-        <img src="assets/img/miko.jpg" alt="Miko R. Zamora" class="hero-photo">
-      </div>
-    </div>
-  </section>
+    </header>
 
-  <!-- 2. FEATURED PROJECTS -->
-  <section id="projects">
-    <div class="container">
-      <span class="section-label">01 · Selected Work</span>
-      <h2 class="section-title">Featured Projects</h2>
-      <div class="projects-grid">
-
-        <article class="card">
+    <main>
+      <!-- 1. HERO -->
+      <section class="hero">
+        <div class="container hero-grid">
           <div>
-            <div class="card-top">
-              <h3>HireHub</h3>
-              <span class="status-badge">completed</span>
-            </div>
-            <div class="project-role">Full-Stack Developer · 2026</div>
-            <p class="project-summary">Full-stack job posting and recruitment portal with role-based access, resume vault, and employer verification.</p>
-            <div class="tag-list">
-              <span class="tag">PHP 8.2 (PDO)</span>
-              <span class="tag">MySQL / MariaDB</span>
-              <span class="tag">Bootstrap 5</span>
-              <span class="tag">JavaScript</span>
-              <span class="tag">Git &amp; GitHub</span>
+            <span class="section-label"
+              >BS Computer Science · Zamboanga City, Philippines</span
+            >
+            <h1>I build web systems that replace manual work.</h1>
+            <p class="hero-bio">
+              BS Computer Science student at Western Mindanao State University
+              focused on practical, secure PHP/MySQL web applications and clean
+              UI/UX.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">View Projects</a>
+              <a href="#contact" class="btn btn-outline">Get in Touch</a>
             </div>
           </div>
-          <div class="card-links">
-            <button type="button" class="link-btn" data-project-json='{"title":"HireHub","role":"Full-Stack Developer","period_label":"2026","description":"Built and deployed across Windows (XAMPP) and Ubuntu Linux (VirtualBox/WSL) with a 21-table normalized MySQL schema, PDO prepared statements, CSRF protection, and .htaccess upload security.","highlights":[{"label":"Public Portal","details":"Multi-criteria job search, view tracking, company directory, and Light/Dark mode switcher."},{"label":"Job Seeker Module","details":"Profile builder, .htaccess-protected PDF resume vault, skill-based SQL job recommendations, and interview timetable."},{"label":"Employer Module","details":"SEC/DTI/BIR verification workflow, job posting wizard, applicant pipeline with notes, and CSV export."},{"label":"Admin Module","details":"Executive KPI dashboard, user/job moderation queues, category CRUD, and security audit logs."}]}'>View Details →</button>
-            <a href="https://github.com/mikola-codes/Hirehub" target="_blank" rel="noopener">GitHub</a>
+          <div class="hero-photo-wrap">
+            <img
+              src="assets/img/miko.jpg"
+              alt="Miko R. Zamora"
+              class="hero-photo"
+            />
           </div>
-        </article>
+        </div>
+      </section>
 
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3>REKORD</h3>
-              <span class="status-badge">prototype</span>
-            </div>
-            <div class="project-role">Mobile &amp; UI/UX Lead · 2026</div>
-            <p class="project-summary">Mobile-first sari-sari store record keeper replacing paper notebooks; user testing with 5 owners drove Bisaya/Tagalog labels and faster item entry.</p>
-            <div class="tag-list">
-              <span class="tag">HTML5 &amp; CSS3</span>
-              <span class="tag">JavaScript</span>
-              <span class="tag">Figma</span>
-            </div>
-          </div>
-          <div class="card-links">
-            <button type="button" class="link-btn" data-project-json='{"title":"REKORD","role":"Mobile & UI/UX Lead","period_label":"2026","description":"Developed during the Wadhwani Foundation Venture Journey and validated with 5 Zamboanga City store owners. Features one-tap sales logging, low-stock alerts, utang tracking, and automatic daily summaries.","highlights":[{"label":"Benta & Utang","details":"One-tap sales logging with Cash/Utang toggle, quick-cash change calculator, and overdue credit alerts."},{"label":"Produkto & Kita","details":"Real-time stock deduction, low-stock badges, and automatic daily profit/sales summaries."}]}'>View Details →</button>
-            <a href="https://github.com/mikola-codes/Rekord" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://rekordd.netlify.app/" target="_blank" rel="noopener">Live Demo</a>
-          </div>
-        </article>
+      <!-- 2. FEATURED PROJECTS -->
+      <section id="projects">
+        <div class="container">
+          <span class="section-label">01 · Selected Work</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="projects-grid">
+            <article class="card">
+              <div>
+                <div class="card-top">
+                  <h3>HireHub</h3>
+                  <span class="status-badge">completed</span>
+                </div>
+                <div class="project-role">Full-Stack Developer · 2026</div>
+                <p class="project-summary">
+                  Full-stack job posting and recruitment portal with role-based
+                  access, resume vault, and employer verification.
+                </p>
+                <div class="tag-list">
+                  <span class="tag">PHP 8.2 (PDO)</span>
+                  <span class="tag">MySQL / MariaDB</span>
+                  <span class="tag">Bootstrap 5</span>
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">Git &amp; GitHub</span>
+                </div>
+              </div>
+              <div class="card-links">
+                <button
+                  type="button"
+                  class="link-btn"
+                  data-project-json='{"title":"HireHub","role":"Full-Stack Developer","period_label":"2026","description":"Built and deployed across Windows (XAMPP) and Ubuntu Linux (VirtualBox/WSL) with a 21-table normalized MySQL schema, PDO prepared statements, CSRF protection, and .htaccess upload security.","highlights":[{"label":"Public Portal","details":"Multi-criteria job search, view tracking, company directory, and Light/Dark mode switcher."},{"label":"Job Seeker Module","details":"Profile builder, .htaccess-protected PDF resume vault, skill-based SQL job recommendations, and interview timetable."},{"label":"Employer Module","details":"SEC/DTI/BIR verification workflow, job posting wizard, applicant pipeline with notes, and CSV export."},{"label":"Admin Module","details":"Executive KPI dashboard, user/job moderation queues, category CRUD, and security audit logs."}]}'
+                >
+                  View Details →
+                </button>
+                <a
+                  href="https://github.com/mikola-codes/Hirehub"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </article>
 
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3>GiftHub</h3>
-              <span class="status-badge">completed</span>
-            </div>
-            <div class="project-role">Full-Stack Developer · Sept – Dec 2025</div>
-            <p class="project-summary">Web-based gift wrapping service request system with normalized SQL database, admin KPI dashboard, and printable documents.</p>
-            <div class="tag-list">
-              <span class="tag">PHP 8.2 (PDO)</span>
-              <span class="tag">MySQL / MariaDB</span>
-              <span class="tag">HTML5 &amp; CSS3</span>
-              <span class="tag">JavaScript</span>
-            </div>
-          </div>
-          <div class="card-links">
-            <button type="button" class="link-btn" data-project-json='{"title":"GiftHub","role":"Full-Stack Developer","period_label":"Sept – Dec 2025","description":"Replaces manual order tracking with automated email notifications, status workflows, and an executive summary dashboard.","highlights":[{"label":"Operations","details":"Normalized SQL schema, automated email notifications, and printable service order documents."}]}'>View Details →</button>
-            <a href="https://github.com/mikola-codes/Gift-Wrapping-Service-Request-System" target="_blank" rel="noopener">GitHub</a>
-          </div>
-        </article>
+            <article class="card">
+              <div>
+                <div class="card-top">
+                  <h3>REKORD</h3>
+                  <span class="status-badge">prototype</span>
+                </div>
+                <div class="project-role">Mobile &amp; UI/UX Lead · 2026</div>
+                <p class="project-summary">
+                  Mobile-first sari-sari store record keeper replacing paper
+                  notebooks; user testing with 5 owners drove Bisaya/Tagalog
+                  labels and faster item entry.
+                </p>
+                <div class="tag-list">
+                  <span class="tag">HTML5 &amp; CSS3</span>
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">Figma</span>
+                </div>
+              </div>
+              <div class="card-links">
+                <button
+                  type="button"
+                  class="link-btn"
+                  data-project-json='{"title":"REKORD","role":"Mobile & UI/UX Lead","period_label":"2026","description":"Developed during the Wadhwani Foundation Venture Journey and validated with 5 Zamboanga City store owners. Features one-tap sales logging, low-stock alerts, utang tracking, and automatic daily summaries.","highlights":[{"label":"Benta & Utang","details":"One-tap sales logging with Cash/Utang toggle, quick-cash change calculator, and overdue credit alerts."},{"label":"Produkto & Kita","details":"Real-time stock deduction, low-stock badges, and automatic daily profit/sales summaries."}]}'
+                >
+                  View Details →
+                </button>
+                <a
+                  href="https://github.com/mikola-codes/Rekord"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+                <a
+                  href="https://rekordd.netlify.app/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live Demo</a
+                >
+              </div>
+            </article>
 
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3>ECO-Project</h3>
-              <span class="status-badge">prototype</span>
-            </div>
-            <div class="project-role">MIS OJT Developer · Feb – Jun 2026</div>
-            <p class="project-summary">Internal web system built with the ECOZONE MIS Division to digitize institutional workflows and support staff operations.</p>
-            <div class="tag-list">
-              <span class="tag">PHP 8.2 (PDO)</span>
-              <span class="tag">MySQL / MariaDB</span>
-              <span class="tag">HTML5 &amp; CSS3</span>
-              <span class="tag">Git &amp; GitHub</span>
-            </div>
-          </div>
-          <div class="card-links">
-            <button type="button" class="link-btn" data-project-json='{"title":"ECO-Project","role":"MIS OJT Developer","period_label":"Feb – Jun 2026","description":"Built in collaboration with the MIS Division team to support internal technical operations and streamline institutional workflows.","highlights":[{"label":"Institutional Scope","details":"Developed on-site with the Zamboanga City Special Economic Zone Authority MIS team."}]}'>View Details →</button>
-            <a href="https://github.com/mikola-codes/ECO-Project" target="_blank" rel="noopener">GitHub</a>
-          </div>
-        </article>
+            <article class="card">
+              <div>
+                <div class="card-top">
+                  <h3>GiftHub</h3>
+                  <span class="status-badge">completed</span>
+                </div>
+                <div class="project-role">
+                  Full-Stack Developer · Sept – Dec 2025
+                </div>
+                <p class="project-summary">
+                  Web-based gift wrapping service request system with normalized
+                  SQL database, admin KPI dashboard, and printable documents.
+                </p>
+                <div class="tag-list">
+                  <span class="tag">PHP 8.2 (PDO)</span>
+                  <span class="tag">MySQL / MariaDB</span>
+                  <span class="tag">HTML5 &amp; CSS3</span>
+                  <span class="tag">JavaScript</span>
+                </div>
+              </div>
+              <div class="card-links">
+                <button
+                  type="button"
+                  class="link-btn"
+                  data-project-json='{"title":"GiftHub","role":"Full-Stack Developer","period_label":"Sept – Dec 2025","description":"Replaces manual order tracking with automated email notifications, status workflows, and an executive summary dashboard.","highlights":[{"label":"Operations","details":"Normalized SQL schema, automated email notifications, and printable service order documents."}]}'
+                >
+                  View Details →
+                </button>
+                <a
+                  href="https://github.com/mikola-codes/Gift-Wrapping-Service-Request-System"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </article>
 
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <h3>StudyPath</h3>
-              <span class="status-badge">completed</span>
-            </div>
-            <div class="project-role">Android Developer · Oct – Dec 2025</div>
-            <p class="project-summary">Android mobile application for study planning, subject tracking, and student productivity.</p>
-            <div class="tag-list">
-              <span class="tag">Kotlin</span>
-              <span class="tag">Android Studio</span>
-            </div>
-          </div>
-          <div class="card-links">
-            <button type="button" class="link-btn" data-project-json='{"title":"StudyPath","role":"Android Developer","period_label":"Oct – Dec 2025","description":"Android mobile app built with Kotlin and Android Studio to help students organize subjects, study plans, and tasks.","highlights":[{"label":"Core Features","details":"Study planning, subject tracking, and productivity workflows."}]}'>View Details →</button>
-            <a href="https://github.com/Laperezoso/studentmanager" target="_blank" rel="noopener">GitHub</a>
-          </div>
-        </article>
+            <article class="card">
+              <div>
+                <div class="card-top">
+                  <h3>ECO-Project</h3>
+                  <span class="status-badge">prototype</span>
+                </div>
+                <div class="project-role">
+                  MIS OJT Developer · Feb – Jun 2026
+                </div>
+                <p class="project-summary">
+                  Institutional system project developed during On-the-Job
+                  Training at the ECOZONE MIS Division.
+                </p>
+                <p class="project-summary">
+                  Internal web system built with the ECOZONE MIS Division to
+                  digitize institutional workflows and support staff operations.
+                </p>
+                <div class="tag-list">
+                  <span class="tag">PHP 8.2 (PDO)</span>
+                  <span class="tag">MySQL / MariaDB</span>
+                  <span class="tag">HTML5 &amp; CSS3</span>
+                  <span class="tag">Git &amp; GitHub</span>
+                </div>
+              </div>
+              <div class="card-links">
+                <button
+                  type="button"
+                  class="link-btn"
+                  data-project-json='{"title":"ECO-Project","role":"MIS OJT Developer","period_label":"Feb – Jun 2026","description":"Built in collaboration with the MIS Division team to support internal technical operations and streamline institutional workflows.","highlights":[{"label":"Institutional Scope","details":"Developed on-site with the Zamboanga City Special Economic Zone Authority MIS team."}]}'
+                >
+                  View Details →
+                </button>
+                <a
+                  href="https://github.com/mikola-codes/ECO-Project"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </article>
 
+            <article class="card">
+              <div>
+                <div class="card-top">
+                  <h3>StudyPath</h3>
+                  <span class="status-badge">completed</span>
+                </div>
+                <div class="project-role">
+                  Android Developer · Oct – Dec 2025
+                </div>
+                <p class="project-summary">
+                  Android mobile application for study planning, subject
+                  tracking, and student productivity.
+                </p>
+                <div class="tag-list">
+                  <span class="tag">Kotlin</span>
+                  <span class="tag">Android Studio</span>
+                </div>
+              </div>
+              <div class="card-links">
+                <button
+                  type="button"
+                  class="link-btn"
+                  data-project-json='{"title":"StudyPath","role":"Android Developer","period_label":"Oct – Dec 2025","description":"Android mobile app built with Kotlin and Android Studio to help students organize subjects, study plans, and tasks.","highlights":[{"label":"Core Features","details":"Study planning, subject tracking, and productivity workflows."}]}'
+                >
+                  View Details →
+                </button>
+                <a
+                  href="https://github.com/Laperezoso/studentmanager"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. SKILLS (2x2) -->
+      <section id="skills">
+        <div class="container">
+          <span class="section-label">02 · Capabilities</span>
+          <h2 class="section-title">Skills &amp; Stack</h2>
+          <div class="skills-grid">
+            <div class="card skill-group">
+              <h3>Languages</h3>
+              <div class="tag-list" style="margin-bottom: 0">
+                <span class="tag">PHP 8.2 (PDO)</span>
+                <span class="tag">C++</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Java</span>
+                <span class="tag">Python</span>
+                <span class="tag">Kotlin</span>
+              </div>
+            </div>
+            <div class="card skill-group">
+              <h3>Web &amp; Mobile</h3>
+              <div class="tag-list" style="margin-bottom: 0">
+                <span class="tag">HTML5 &amp; CSS3</span>
+                <span class="tag">Bootstrap 5</span>
+                <span class="tag">TailwindCSS</span>
+                <span class="tag">Android Studio</span>
+              </div>
+            </div>
+            <div class="card skill-group">
+              <h3>Databases &amp; DevOps</h3>
+              <div class="tag-list" style="margin-bottom: 0">
+                <span class="tag">MySQL / MariaDB</span>
+                <span class="tag">SQLite / SQL Server</span>
+                <span class="tag">Apache / XAMPP</span>
+                <span class="tag">Ubuntu Linux &amp; WSL</span>
+              </div>
+            </div>
+            <div class="card skill-group">
+              <h3>Tools &amp; Concepts</h3>
+              <div class="tag-list" style="margin-bottom: 0">
+                <span class="tag">Git &amp; GitHub</span>
+                <span class="tag">Figma</span>
+                <span class="tag">Database Design (3NF)</span>
+                <span class="tag">OOP &amp; Agile</span>
+                <span class="tag">ChatGPT</span>
+                <span class="tag">Claude</span>
+                <span class="tag">Gemini / Antigravity</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. ABOUT -->
+      <section id="about">
+        <div class="container">
+          <span class="section-label">03 · Background</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="about-grid">
+            <div>
+              <p class="about-text">
+                Detail-oriented Computer Science student with hands-on
+                experience in web application development, relational database
+                design, and IT support. Through my OJT at ECOZONE and full-stack
+                academic and venture work, I focus on turning messy manual
+                workflows into reliable digital systems.
+              </p>
+              <p class="meta-line">
+                <strong>Languages:</strong> Filipino (Native), Chavacano
+                (Native), English
+              </p>
+            </div>
+            <div class="card">
+              <h3 style="margin-bottom: 12px">Education</h3>
+              <div class="edu-item">
+                <strong>BS in Computer Science</strong>
+                <div class="meta-line">
+                  Western Mindanao State University · 2024 – 2028
+                </div>
+                <div class="meta-line">Expected Graduation: July 2028</div>
+              </div>
+              <div class="edu-item">
+                <strong>Senior High School — STEM</strong>
+                <div class="meta-line">
+                  Talisayan National High School · 2022 – 2024
+                </div>
+              </div>
+
+              <h3 style="margin: 22px 0 8px">Certifications</h3>
+              <div class="cert-item">
+                <strong>Responsive Web Design</strong>
+                <div class="meta-line">FreeCodeCamp · 2025</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. EXPERIENCE -->
+      <section id="experience">
+        <div class="container">
+          <span class="section-label">04 · Journey</span>
+          <h2 class="section-title">Experience</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-period">Feb – Jun 2026</div>
+              <h3>On-the-Job Trainee, MIS Division</h3>
+              <div class="timeline-org">
+                ECOZONE (Zamboanga City Special Economic Zone Authority) ·
+                Zamboanga City
+              </div>
+              <p class="about-text" style="margin-bottom: 0">
+                Supported the MIS Division on internal system development
+                (ECO-Project), IT troubleshooting, and technical operations in a
+                live institutional environment.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-period">2026</div>
+              <h3>Mobile &amp; UI/UX Lead (REKORD)</h3>
+              <div class="timeline-org">
+                Wadhwani Foundation Venture Journey · WMSU, Zamboanga City
+              </div>
+              <p class="about-text" style="margin-bottom: 0">
+                Designed and prototyped a mobile-first record-keeping web app
+                for sari-sari stores; conducted user interviews and usability
+                testing with 5 local store owners.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-period">Jun – Aug 2025</div>
+              <h3>Administrative Assistant</h3>
+              <div class="timeline-org">
+                One Nephro Dialysis &amp; Diagnostic Center · Zamboanga City
+              </div>
+              <p class="about-text" style="margin-bottom: 0">
+                Maintained accurate patient and office records using computer
+                tools.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-period">Feb – Sep 2024</div>
+              <h3>Virtual Assistant</h3>
+              <div class="timeline-org">
+                Silicon Valley Commerce · Zamboanga del Sur
+              </div>
+              <p class="about-text" style="margin-bottom: 0">
+                Managed data entry, online research, and digital file
+                organization for remote operations.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. CONTACT -->
+      <section id="contact">
+        <div class="container">
+          <span class="section-label">05 · Get in Touch</span>
+          <h2 class="section-title">Contact</h2>
+          <div class="contact-grid">
+            <div>
+              <p class="about-text">
+                Open to part-time internships or junior web developer roles
+                while completing my BSCS degree (graduating July 2028).
+              </p>
+              <p>
+                <strong>Email:</strong>
+                <a href="mailto:mikolairamos@gmail.com"
+                  >mikolairamos@gmail.com</a
+                >
+              </p>
+              <p>
+                <strong>GitHub:</strong>
+                <a
+                  href="https://github.com/mikola-codes"
+                  target="_blank"
+                  rel="noopener"
+                  >https://github.com/mikola-codes</a
+                >
+              </p>
+              <p>
+                <strong>LinkedIn:</strong>
+                <a
+                  href="https://linkedin.com/in/miko-zamora-b6058b3a7"
+                  target="_blank"
+                  rel="noopener"
+                  >LinkedIn Profile</a
+                >
+              </p>
+            </div>
+            <div class="card">
+              <form
+                action="mailto:mikolairamos@gmail.com"
+                method="POST"
+                enctype="text/plain"
+              >
+                <div class="form-group">
+                  <label for="sender_name">Name</label>
+                  <input type="text" id="sender_name" name="Name" required />
+                </div>
+                <div class="form-group">
+                  <label for="sender_email">Email</label>
+                  <input type="email" id="sender_email" name="Email" required />
+                </div>
+                <div class="form-group">
+                  <label for="message">Message</label>
+                  <textarea
+                    id="message"
+                    name="Message"
+                    rows="4"
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">
+                  Send Email
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2026 Miko R. Zamora</span>
+        <span>Zamboanga City, Philippines</span>
+      </div>
+    </footer>
+
+    <!-- Project Details Modal -->
+    <div class="modal-backdrop" id="projectModal">
+      <div class="modal-box">
+        <button
+          type="button"
+          class="modal-close"
+          id="modalClose"
+          aria-label="Close"
+        >
+          ×
+        </button>
+        <h2 id="modalTitle"></h2>
+        <p class="project-role" id="modalRole"></p>
+        <p class="about-text" id="modalDesc"></p>
+        <ul class="highlight-list" id="modalHighlights"></ul>
       </div>
     </div>
-  </section>
 
-  <!-- 3. SKILLS (2x2) -->
-  <section id="skills">
-    <div class="container">
-      <span class="section-label">02 · Capabilities</span>
-      <h2 class="section-title">Skills &amp; Stack</h2>
-      <div class="skills-grid">
-        <div class="card skill-group">
-          <h3>Languages</h3>
-          <div class="tag-list" style="margin-bottom:0;">
-            <span class="tag">PHP 8.2 (PDO)</span>
-            <span class="tag">C++</span>
-            <span class="tag">JavaScript</span>
-            <span class="tag">Java</span>
-            <span class="tag">Python</span>
-            <span class="tag">Kotlin</span>
-          </div>
-        </div>
-        <div class="card skill-group">
-          <h3>Web &amp; Mobile</h3>
-          <div class="tag-list" style="margin-bottom:0;">
-            <span class="tag">HTML5 &amp; CSS3</span>
-            <span class="tag">Bootstrap 5</span>
-            <span class="tag">TailwindCSS</span>
-            <span class="tag">Android Studio</span>
-          </div>
-        </div>
-        <div class="card skill-group">
-          <h3>Databases &amp; DevOps</h3>
-          <div class="tag-list" style="margin-bottom:0;">
-            <span class="tag">MySQL / MariaDB</span>
-            <span class="tag">SQLite / SQL Server</span>
-            <span class="tag">Apache / XAMPP</span>
-            <span class="tag">Ubuntu Linux &amp; WSL</span>
-          </div>
-        </div>
-        <div class="card skill-group">
-          <h3>Tools &amp; Concepts</h3>
-          <div class="tag-list" style="margin-bottom:0;">
-            <span class="tag">Git &amp; GitHub</span>
-            <span class="tag">Figma</span>
-            <span class="tag">Database Design (3NF)</span>
-            <span class="tag">OOP &amp; Agile</span>
-            <span class="tag">ChatGPT</span>
-            <span class="tag">Claude</span>
-            <span class="tag">Gemini / Antigravity</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 4. ABOUT -->
-  <section id="about">
-    <div class="container">
-      <span class="section-label">03 · Background</span>
-      <h2 class="section-title">About Me</h2>
-      <div class="about-grid">
-        <div>
-          <p class="about-text">Detail-oriented Computer Science student with hands-on experience in web application development, relational database design, and IT support. Through my OJT at ECOZONE and full-stack academic and venture work, I focus on turning messy manual workflows into reliable digital systems.</p>
-          <p class="meta-line"><strong>Languages:</strong> Filipino (Native), Chavacano (Native), English</p>
-        </div>
-        <div class="card">
-          <h3 style="margin-bottom:12px;">Education</h3>
-          <div class="edu-item">
-            <strong>BS in Computer Science</strong>
-            <div class="meta-line">Western Mindanao State University · 2024 – 2028</div>
-            <div class="meta-line">Expected Graduation: July 2028</div>
-          </div>
-          <div class="edu-item">
-            <strong>Senior High School — STEM</strong>
-            <div class="meta-line">Talisayan National High School · 2022 – 2024</div>
-          </div>
-
-          <h3 style="margin:22px 0 8px;">Certifications</h3>
-          <div class="cert-item">
-            <strong>Responsive Web Design</strong>
-            <div class="meta-line">FreeCodeCamp · 2025</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5. EXPERIENCE -->
-  <section id="experience">
-    <div class="container">
-      <span class="section-label">04 · Journey</span>
-      <h2 class="section-title">Experience</h2>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-period">Feb – Jun 2026</div>
-          <h3>On-the-Job Trainee, MIS Division</h3>
-          <div class="timeline-org">ECOZONE (Zamboanga City Special Economic Zone Authority) · Zamboanga City</div>
-          <p class="about-text" style="margin-bottom:0;">Supported the MIS Division on internal system development (ECO-Project), IT troubleshooting, and technical operations in a live institutional environment.</p>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-period">2026</div>
-          <h3>Mobile &amp; UI/UX Lead (REKORD)</h3>
-          <div class="timeline-org">Wadhwani Foundation Venture Journey · WMSU, Zamboanga City</div>
-          <p class="about-text" style="margin-bottom:0;">Designed and prototyped a mobile-first record-keeping web app for sari-sari stores; conducted user interviews and usability testing with 5 local store owners.</p>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-period">Jun – Aug 2025</div>
-          <h3>Administrative Assistant</h3>
-          <div class="timeline-org">One Nephro Dialysis &amp; Diagnostic Center · Zamboanga City</div>
-          <p class="about-text" style="margin-bottom:0;">Maintained accurate patient and office records using computer tools.</p>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-period">Feb – Sep 2024</div>
-          <h3>Virtual Assistant</h3>
-          <div class="timeline-org">Silicon Valley Commerce · Zamboanga del Sur</div>
-          <p class="about-text" style="margin-bottom:0;">Managed data entry, online research, and digital file organization for remote operations.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 6. CONTACT -->
-  <section id="contact">
-    <div class="container">
-      <span class="section-label">05 · Get in Touch</span>
-      <h2 class="section-title">Contact</h2>
-      <div class="contact-grid">
-        <div>
-          <p class="about-text">Open to part-time internships or junior web developer roles while completing my BSCS degree (graduating July 2028).</p>
-          <p><strong>Email:</strong> <a href="mailto:mikolairamos@gmail.com">mikolairamos@gmail.com</a></p>
-          <p><strong>GitHub:</strong> <a href="https://github.com/mikola-codes" target="_blank" rel="noopener">https://github.com/mikola-codes</a></p>
-          <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/miko-zamora-b6058b3a7" target="_blank" rel="noopener">LinkedIn Profile</a></p>
-        </div>
-        <div class="card">
-          <form action="mailto:mikolairamos@gmail.com" method="POST" enctype="text/plain">
-            <div class="form-group">
-              <label for="sender_name">Name</label>
-              <input type="text" id="sender_name" name="Name" required>
-            </div>
-            <div class="form-group">
-              <label for="sender_email">Email</label>
-              <input type="email" id="sender_email" name="Email" required>
-            </div>
-            <div class="form-group">
-              <label for="message">Message</label>
-              <textarea id="message" name="Message" rows="4" required></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary">Send Email</button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="site-footer">
-  <div class="container footer-inner">
-    <span>© 2026 Miko R. Zamora</span>
-    <span>Zamboanga City, Philippines</span>
-  </div>
-</footer>
-
-<!-- Project Details Modal -->
-<div class="modal-backdrop" id="projectModal">
-  <div class="modal-box">
-    <button type="button" class="modal-close" id="modalClose" aria-label="Close">×</button>
-    <h2 id="modalTitle"></h2>
-    <p class="project-role" id="modalRole"></p>
-    <p class="about-text" id="modalDesc"></p>
-    <ul class="highlight-list" id="modalHighlights"></ul>
-  </div>
-</div>
-
-<script src="assets/js/app.js"></script>
-</body>
+    <script src="assets/js/app.js"></script>
+  </body>
 </html>
