@@ -33,7 +33,7 @@ INSERT INTO projects (id, title, slug, status, role, summary, description, perio
  'Replaces manual order tracking with automated email notifications, status workflows, and an executive summary dashboard.',
  'Sept – Dec 2025', NULL, 'https://github.com/mikola-codes/Gift-Wrapping-Service-Request-System', 1, 3),
 (4, 'ECO-Project', 'eco-project', 'prototype', 'MIS OJT Developer',
- 'Institutional system project developed during On-the-Job Training at the ECOZONE MIS Division.',
+ 'Internal web system built with the ECOZONE MIS Division to digitize institutional workflows and support staff operations.',
  'Built in collaboration with the MIS Division team to support internal technical operations and streamline institutional workflows.',
  'Feb – Jun 2026', NULL, 'https://github.com/mikola-codes/ECO-Project', 1, 4)
 ON DUPLICATE KEY UPDATE title = VALUES(title);
