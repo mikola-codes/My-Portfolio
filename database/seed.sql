@@ -15,7 +15,7 @@ VALUES (
   'ae202402613@wmsu.edu.ph',
   'assets/img/miko.jpg',
   'https://github.com/mikola-codes',
-  'https://www.linkedin.com/in/miko-zamora-b6058b3a7'
+  'https://linkedin.com/in/miko-zamora-b6058b3a7'
 ) ON DUPLICATE KEY UPDATE full_name = VALUES(full_name);
 
 -- Projects
@@ -52,9 +52,11 @@ INSERT INTO project_highlights (project_id, label, details, sort_order) VALUES
 -- Skills
 INSERT INTO skills (id, name, category, sort_order) VALUES
 (1, 'PHP 8.2 (PDO)', 'Languages', 1),
-(2, 'JavaScript', 'Languages', 2),
-(3, 'C++', 'Languages', 3),
-(4, 'Kotlin', 'Languages', 4),
+(2, 'C++', 'Languages', 2),
+(3, 'JavaScript', 'Languages', 3),
+(4, 'Java', 'Languages', 4),
+(17, 'Python', 'Languages', 5),
+(18, 'Kotlin', 'Languages', 6),
 (5, 'HTML5 & CSS3', 'Web & Mobile', 1),
 (6, 'Bootstrap 5', 'Web & Mobile', 2),
 (7, 'TailwindCSS', 'Web & Mobile', 3),
@@ -66,7 +68,10 @@ INSERT INTO skills (id, name, category, sort_order) VALUES
 (13, 'Git & GitHub', 'Tools & Concepts', 1),
 (14, 'Figma', 'Tools & Concepts', 2),
 (15, 'Database Design (3NF)', 'Tools & Concepts', 3),
-(16, 'OOP & Agile', 'Tools & Concepts', 4)
+(16, 'OOP & Agile', 'Tools & Concepts', 4),
+(19, 'ChatGPT', 'Tools & Concepts', 5),
+(20, 'Claude', 'Tools & Concepts', 6),
+(21, 'Gemini / Antigravity', 'Tools & Concepts', 7)
 ON DUPLICATE KEY UPDATE name = VALUES(name);
 
 -- Project-Skill links
