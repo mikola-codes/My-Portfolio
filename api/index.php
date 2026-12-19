@@ -37,7 +37,6 @@ function json_body(): array
 {
     $body = json_decode((string) file_get_contents('php://input'), true);
     if (!is_array($body) || ($body && array_is_list($body))) {
-        fail(400, 'Send a JSON object as the request body (in Postman: Body > raw > JSON).');
     }
     return $body;
 }

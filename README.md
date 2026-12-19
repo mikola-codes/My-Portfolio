@@ -4,7 +4,6 @@
 - `portfolio.php`: the same page, filled from the database
 - `admin/`: the CMS
 - `api/`: the REST API
-- `postman/`: a Postman collection for the API
 
 The CMS and API need PHP 8.2 and MySQL/MariaDB, so they run on XAMPP or a PHP host, not on Vercel. Editing content in the CMS changes `portfolio.php` and the API. It does not change `index.html`.
 
@@ -18,9 +17,7 @@ The CMS and API need PHP 8.2 and MySQL/MariaDB, so they run on XAMPP or a PHP ho
 
 The database connection defaults to XAMPP's (`root`, no password). To use another one, set the `DB_HOST`, `DB_NAME`, `DB_USER` and `DB_PASS` environment variables.
 
-## Using the API in Postman
 
-1. In Postman, choose **Import** and select `postman/Portfolio-API.postman_collection.json`.
 2. Open the collection's **Variables** tab. Check `base_url` (`http://localhost/PortfolioM/api`) and set `admin_password` to your password.
 3. Send **Auth > Log in**. It saves the token, and the other requests use it.
 
